@@ -311,6 +311,57 @@
           }
         ]
       }
-    }
+    },
+        {
+      "id": "anim_11",
+      "bg": "anim_11.webp",
+      "zip": "click_effect11.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+      },
+      {
+        "id": "anim_12",
+        "bg": "anim_12.webp",
+        "zip": "click_effect12.zip",
+        "clickAnimation": {
+          "type": "Random",
+          "pool": [
+            {
+              "type": "POP_ICON",
+              "effect_icons": [
+                "click_effect1.webp"
+              ],
+              "durationMs": 950,
+              "iconSizeDp": 22,
+              "peakScale": 1.7,
+              "riseFraction": 0.8,
+              "keySubEffect": {
+                "type": "SHAKE",
+                "amplitudeDp": 2.7,
+                "durationMs": 280,
+                "oscillations": 5
+              }
+            }
+          ]
+        }
   ]
 }
