@@ -73,7 +73,7 @@
     {
       "id": "anim_3",
       "bg": "anim_3.webp",
-      "zip": "anim_3.zip",
+      "zip": "click_effect3.zip",
       "clickAnimation": {
       
             "type": "POP_ICON",
@@ -214,7 +214,7 @@
     {
       "id": "anim_7",
       "bg": "anim_7.webp",
-      "zip": "anim_7.zip",
+      "zip": "click_effect7.zip",
       "clickAnimation": {
         "type": "Random",
         "pool": [
@@ -263,7 +263,7 @@
     {
       "id": "anim_9",
       "bg": "anim_9.webp",
-      "zip": "click_efefct9.zip",
+      "zip": "click_effect9.zip",
       "clickAnimation": {
         "type": "Random",
         "pool": [
@@ -289,7 +289,7 @@
     {
       "id": "anim_10",
       "bg": "anim_10.webp",
-      "zip": "click_efefct10.zip",
+      "zip": "click_effect10.zip",
       "clickAnimation": {
         "type": "Random",
         "pool": [
