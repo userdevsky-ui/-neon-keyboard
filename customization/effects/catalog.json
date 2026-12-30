@@ -3,7 +3,7 @@
     {
       "id": "anim_1",
       "bg": "anim_1.webp",
-      "zip": "click_efefct1.zip",
+      "zip": "click_effect1.zip",
       "clickAnimation": {
         "type": "Random",
         "pool": [
