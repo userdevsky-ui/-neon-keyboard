@@ -268,7 +268,7 @@
           {
             "type": "POP_ICON",
             "effect_icons": [
-              "click_effect2.webp"
+              "click_effect1.webp"
             ],
             "durationMs": 950,
             "iconSizeDp": 22,
