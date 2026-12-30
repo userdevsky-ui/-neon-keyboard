@@ -1,17 +1,316 @@
 {
-  "effectIds": [
-  "click_effect1.zip",
-  "click_effect2.zip",
-  "click_effect3.zip",
-  "click_effect4.zip",
-  "click_effect5.zip",
-  "click_effect6.zip",
-  "click_effect7.zip",
-  "click_effect8.zip",
-  "click_effect9.zip",
-  "click_effect10.zip",
-  "click_effect11.zip",
-  "click_effect12.zip",
-  "click_effect13.zip"
- ]
+  "pool": [
+    {
+      "id": "anim_1",
+      "bg": "anim_1.webp",
+      "zip": "click_efefct1.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect2.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          },
+          {
+            "type": "INNER_GRAVITY_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "iconCount": 1,
+            "iconSizeDp": 28,
+            "jumpHeightDp": 40,
+            "gravityDp": 2100,
+            "restitution": 0.5,
+            "spreadDp": 0,
+            "keySubEffect": {
+              "type": "SCALE",
+              "minScale": 0.86,
+              "maxScale": 1.08,
+              "durationMs": 260
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_2",
+      "bg": "anim_2.webp",
+      "zip": "click_effect2.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+      },
+    {
+      "id": "anim_3",
+      "bg": "anim_3.webp",
+      "zip": "anim_3.zip",
+      "clickAnimation": {
+      
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp",
+              "click_effect2.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+        
+      }
+    },
+    {
+      "id": "anim_4",
+      "bg": "anim_4.webp",
+      "zip": "click_effect4.zip",
+      "clickAnimation": {
+     
+          "type": "ORBIT",
+            "tint": -139830,
+            "particleCount": 10,
+            "durationMs": 260,
+            "particleSizeDp": 5.5,
+            "orbitPaddingDp": 10,
+            "arcDegrees": 120,
+            "keySubEffect": {
+              "type": "MAGNETIC",
+              "effect_icons": [
+                "click_effect1.webp",
+                "click_effect2.webp",
+                "click_effect3.webp"
+              ],
+              "particleCount": 5,
+              "durationMs": 1100,
+              "iconSizeDp": 16
+            }
+          }
+    },
+    {
+      "id": "anim_5",
+      "bg": "anim_5.webp",
+      "zip": "click_effect5.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          },
+          {
+            "type": "FLOATING_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "iconCount": 1,
+            "durationMs": 760,
+            "iconSizeDp": 30,
+            "riseDp": 40,
+            "driftDp": 16,
+            "spreadDp": 32,
+            "keySubEffect": {
+              "type": "LEAK",
+              "effect_icons": [
+                "click_effect1.webp"
+              ],
+              "particleCount": 2,
+              "durationMs": 2100,
+              "iconSizeDp": 15
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_6",
+      "bg": "anim_6.webp",
+      "zip": "click_effect6.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          },
+          {
+            "type": "INNER_GRAVITY_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "iconCount": 1,
+            "iconSizeDp": 28,
+            "jumpHeightDp": 40,
+            "gravityDp": 2100,
+            "restitution": 0.5,
+            "spreadDp": 0,
+            "keySubEffect": {
+              "type": "SCALE",
+              "minScale": 0.86,
+              "maxScale": 1.08,
+              "durationMs": 260
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_7",
+      "bg": "anim_7.webp",
+      "zip": "anim_7.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 35,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_8",
+      "bg": "anim_8.webp",
+      "zip": "click_effect8.zip",
+      "clickAnimation": {
+        "type": "ORBIT",
+        "tint": -139830,
+        "particleCount": 10,
+        "durationMs": 260,
+        "particleSizeDp": 5.5,
+        "orbitPaddingDp": 10,
+        "arcDegrees": 120,
+        "keySubEffect": {
+          "type": "MAGNETIC",
+          "effect_icons": [
+            "click_effect1.webp"
+          ],
+          "particleCount": 5,
+          "durationMs": 1100,
+          "iconSizeDp": 16
+        }
+      }
+    },
+    {
+      "id": "anim_9",
+      "bg": "anim_9.webp",
+      "zip": "click_efefct9.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect2.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_10",
+      "bg": "anim_10.webp",
+      "zip": "click_efefct10.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect2.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    }
+  ]
 }
