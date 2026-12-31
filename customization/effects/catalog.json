@@ -240,7 +240,7 @@
               "click_effect1.webp"
             ],
             "durationMs": 950,
-            "iconSizeDp": 35,
+            "iconSizeDp": 20,
             "peakScale": 1.7,
             "riseFraction": 0.8,
             "keySubEffect": {
