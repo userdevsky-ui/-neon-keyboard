@@ -240,7 +240,7 @@
               "click_effect1.webp"
             ],
             "durationMs": 950,
-            "iconSizeDp": 20,
+            "iconSizeDp": 35,
             "peakScale": 1.7,
             "riseFraction": 0.8,
             "keySubEffect": {
@@ -509,6 +509,156 @@
       "id": "anim_17",
       "bg": "anim_17.webp",
       "zip": "click_effect17.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_18",
+      "bg": "anim_18.webp",
+      "zip": "click_effect18.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_19",
+      "bg": "anim_19.webp",
+      "zip": "click_effect19.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_20",
+      "bg": "anim_20.webp",
+      "zip": "click_effect20.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "INNER_GRAVITY_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "iconCount": 1,
+            "iconSizeDp": 28,
+            "jumpHeightDp": 40,
+            "gravityDp": 2100,
+            "restitution": 0.5,
+            "spreadDp": 0,
+            "keySubEffect": {
+              "type": "SCALE",
+              "minScale": 0.86,
+              "maxScale": 1.08,
+              "durationMs": 260
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_21",
+      "bg": "anim_21.webp",
+      "zip": "click_effect21.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          },
+          {
+            "type": "INNER_GRAVITY_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "iconCount": 1,
+            "iconSizeDp": 28,
+            "jumpHeightDp": 40,
+            "gravityDp": 2100,
+            "restitution": 0.5,
+            "spreadDp": 0,
+            "keySubEffect": {
+              "type": "SCALE",
+              "minScale": 0.86,
+              "maxScale": 1.08,
+              "durationMs": 260
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_22",
+      "bg": "anim_22.webp",
+      "zip": "click_effect22.zip",
       "clickAnimation": {
         "type": "Random",
         "pool": [
