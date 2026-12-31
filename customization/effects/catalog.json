@@ -69,17 +69,40 @@
           }
         ]
       }
-      },
+    },
     {
       "id": "anim_3",
       "bg": "anim_3.webp",
       "zip": "click_effect3.zip",
       "clickAnimation": {
-      
+        "type": "POP_ICON",
+        "effect_icons": [
+          "click_effect1.webp",
+          "click_effect2.webp"
+        ],
+        "durationMs": 950,
+        "iconSizeDp": 22,
+        "peakScale": 1.7,
+        "riseFraction": 0.8,
+        "keySubEffect": {
+          "type": "SHAKE",
+          "amplitudeDp": 2.7,
+          "durationMs": 280,
+          "oscillations": 5
+        }
+      }
+    },
+    {
+      "id": "anim_4",
+      "bg": "anim_4.webp",
+      "zip": "click_effect4.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
             "type": "POP_ICON",
             "effect_icons": [
-              "click_effect1.webp",
-              "click_effect2.webp"
+              "click_effect1.webp"
             ],
             "durationMs": 950,
             "iconSizeDp": 22,
@@ -91,16 +114,9 @@
               "durationMs": 280,
               "oscillations": 5
             }
-        
-      }
-    },
-    {
-      "id": "anim_4",
-      "bg": "anim_4.webp",
-      "zip": "click_effect4.zip",
-      "clickAnimation": {
-     
-          "type": "ORBIT",
+          },
+          {
+            "type": "ORBIT",
             "tint": -139830,
             "particleCount": 10,
             "durationMs": 260,
@@ -110,13 +126,15 @@
             "keySubEffect": {
               "type": "MAGNETIC",
               "effect_icons": [
-                "click_effect1.webp",
+                "click_effect1.webp"
               ],
               "particleCount": 5,
               "durationMs": 1100,
               "iconSizeDp": 16
             }
           }
+        ]
+      }
     },
     {
       "id": "anim_5",
@@ -240,22 +258,43 @@
       "bg": "anim_8.webp",
       "zip": "click_effect8.zip",
       "clickAnimation": {
-        "type": "ORBIT",
-        "tint": -139830,
-        "particleCount": 10,
-        "durationMs": 260,
-        "particleSizeDp": 5.5,
-        "orbitPaddingDp": 10,
-        "arcDegrees": 120,
-        "keySubEffect": {
-          "type": "MAGNETIC",
-          "effect_icons": [
-            "click_effect1.webp"
-          ],
-          "particleCount": 5,
-          "durationMs": 1100,
-          "iconSizeDp": 16
-        }
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          },
+          {
+            "type": "ORBIT",
+            "tint": -139830,
+            "particleCount": 10,
+            "durationMs": 260,
+            "particleSizeDp": 5.5,
+            "orbitPaddingDp": 10,
+            "arcDegrees": 120,
+            "keySubEffect": {
+              "type": "MAGNETIC",
+              "effect_icons": [
+                "click_effect1.webp"
+              ],
+              "particleCount": 5,
+              "durationMs": 1100,
+              "iconSizeDp": 16
+            }
+          }
+        ]
       }
     },
     {
@@ -310,7 +349,7 @@
         ]
       }
     },
-        {
+    {
       "id": "anim_11",
       "bg": "anim_11.webp",
       "zip": "click_effect11.zip",
@@ -335,31 +374,162 @@
           }
         ]
       }
-      },
-      {
-        "id": "anim_12",
-        "bg": "anim_12.webp",
-        "zip": "click_effect12.zip",
-        "clickAnimation": {
-          "type": "Random",
-          "pool": [
-            {
-              "type": "POP_ICON",
-              "effect_icons": [
-                "click_effect1.webp"
-              ],
-              "durationMs": 950,
-              "iconSizeDp": 22,
-              "peakScale": 1.7,
-              "riseFraction": 0.8,
-              "keySubEffect": {
-                "type": "SHAKE",
-                "amplitudeDp": 2.7,
-                "durationMs": 280,
-                "oscillations": 5
-              }
+    },
+    {
+      "id": "anim_12",
+      "bg": "anim_12.webp",
+      "zip": "click_effect12.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
             }
-          ]
-        }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_13",
+      "bg": "anim_13.webp",
+      "zip": "click_effect13.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_14",
+      "bg": "anim_14.webp",
+      "zip": "click_effect14.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_15",
+      "bg": "anim_15.webp",
+      "zip": "click_effect15.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_16",
+      "bg": "anim_16.webp",
+      "zip": "click_effect16.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_17",
+      "bg": "anim_17.webp",
+      "zip": "click_effect17.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    }
   ]
 }
