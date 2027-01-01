@@ -680,6 +680,115 @@
           }
         ]
       }
+    },
+    {
+      "id": "anim_23",
+      "bg": "anim_23.webp",
+      "zip": "click_effect23.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_24",
+      "bg": "anim_24.webp",
+      "zip": "click_effect24.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_25",
+      "bg": "anim_25.webp",
+      "zip": "click_effect25.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "POP_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "durationMs": 950,
+            "iconSizeDp": 22,
+            "peakScale": 1.7,
+            "riseFraction": 0.8,
+            "keySubEffect": {
+              "type": "SHAKE",
+              "amplitudeDp": 2.7,
+              "durationMs": 280,
+              "oscillations": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim_26",
+      "bg": "anim_26.webp",
+      "zip": "click_effect26.zip",
+      "clickAnimation": {
+        "type": "Random",
+        "pool": [
+          {
+            "type": "FLOATING_ICON",
+            "effect_icons": [
+              "click_effect1.webp"
+            ],
+            "iconCount": 1,
+            "durationMs": 760,
+            "iconSizeDp": 30,
+            "riseDp": 40,
+            "driftDp": 16,
+            "spreadDp": 32,
+            "keySubEffect": {
+              "type": "LEAK",
+              "effect_icons": [
+                "click_effect1.webp"
+              ],
+              "particleCount": 2,
+              "durationMs": 2100,
+              "iconSizeDp": 15
+            }
+          }
+        ]
+      }
     }
   ]
 }
